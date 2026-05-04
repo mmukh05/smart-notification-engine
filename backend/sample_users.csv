@@ -1,0 +1,11 @@
+id,name,open_rate,last_active_days,notifications_today,ignored_recently,opted_out,last_notification_hours_ago,preferred_hour,push_open_rate,sms_response_rate
+u1,Alice Johnson,0.82,1,0,1,false,5,9,0.85,0.40
+u2,Bob Martinez,0.35,7,2,4,false,1,12,0.20,0.55
+u3,Carol Smith,0.60,3,1,2,true,10,18,0.55,0.65
+u4,David Lee,0.91,0,1,0,false,3,10,0.93,0.30
+u5,Eva Chen,0.15,14,0,6,false,48,8,0.10,0.25
+u6,Frank Williams,0.72,2,1,1,false,6,11,0.70,0.75
+u7,Grace Park,0.45,5,0,3,false,24,14,0.35,0.60
+u8,Henry Nguyen,0.88,0,0,0,false,12,9,0.90,0.45
+u9,Irene Davis,0.28,10,2,5,false,0.5,17,0.15,0.50
+u10,Jake Thompson,0.55,4,0,2,false,8,13,0.50,0.55

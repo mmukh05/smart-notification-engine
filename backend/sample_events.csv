@@ -1,0 +1,5 @@
+id,label,importance,description
+refill_due,Refill Due,0.9,User's prescription refill is coming up
+inactivity,Inactivity Alert,0.5,User hasn't opened the app recently
+app_open,App Opened,0.3,User just opened the app
+promo_offer,Promotional Offer,0.6,New promotional offer available
